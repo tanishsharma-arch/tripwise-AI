@@ -1,17 +1,58 @@
-import { useState } from 'react'
+import "./App.css";
 
 function App() {
-  const [travellers, setTravellers] = useState(1)
-
   return (
-    <div>
-      <p>Travellers: {travellers}</p>
-      <button onClick={() => setTravellers(travellers + 1)}>Add one</button>
-      <button onClick={() => setTravellers(Math.max(1, travellers - 1))}>
-        Remove one
-      </button>
+    <div className="app">
+
+      {/* Navigation bar */}
+      <header className="navbar">
+        <h2 className="logo">TripWise AI</h2>
+
+        <nav>
+          <a href="#home">Home</a>
+          <a href="#features">Features</a>
+          <a href="#about">About</a>
+        </nav>
+
+        <button className="nav-button">
+          Get Started
+        </button>
+      </header>
+
+      {/* Main hero section */}
+      <main>
+        <section className="hero" id="home">
+
+          <p className="tagline">
+            YOUR JOURNEY, INTELLIGENTLY PLANNED
+          </p>
+
+          <h1>
+            Explore the world.
+            <br />
+            <span>We'll plan the journey.</span>
+          </h1>
+
+          <p className="description">
+            Discover destinations, create personalized
+            itineraries, and plan your next adventure
+            with the power of AI.
+          </p>
+
+          <button className="hero-button">
+            Start Planning
+          </button>
+
+        </section>
+      </main>
+
+      {/* Footer */}
+      <footer>
+        <p>© 2026 TripWise AI. Built for curious travellers.</p>
+      </footer>
+
     </div>
-  )
+  );
 }
 
-export default App
+export default App;
